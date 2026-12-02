@@ -9,7 +9,7 @@ import 'package:flutter/foundation.dart';
 /// {@endtemplate}
 class CallbackDebouncer {
   /// {@macro callback_debouncer}
-  CallbackDebouncer(this._delay);
+  new(this._delay);
 
   final Duration _delay;
   Timer? _timer;

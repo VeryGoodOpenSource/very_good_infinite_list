@@ -21,7 +21,7 @@ import 'package:very_good_infinite_list/src/sliver_infinite_list.dart';
 /// - [SliverInfiniteList]. The sliver version of this widget.
 class InfiniteList extends StatelessWidget {
   /// {@macro infinite_list}
-  const InfiniteList({
+  const new({
     required this.itemCount,
     required this.onFetchData,
     required this.itemBuilder,
@@ -254,7 +254,7 @@ class InfiniteList extends StatelessWidget {
 /// To work just as a plain ListView, It should automatically apply a
 /// media query padding if the passing options is omitted or null.
 class _ContextualSliverPadding extends StatelessWidget {
-  const _ContextualSliverPadding({
+  const new({
     required this.scrollDirection,
     required this.sliver,
     this.padding,
