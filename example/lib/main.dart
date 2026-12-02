@@ -2,7 +2,7 @@ import 'package:example/advanced/advanced_example.dart';
 import 'package:example/centralized/centralized_examples.dart';
 import 'package:example/simple/simple_example.dart';
 import 'package:example/sliver/sliver_example.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 void main() {
   runApp(
