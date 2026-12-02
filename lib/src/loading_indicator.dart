@@ -10,7 +10,7 @@ import 'package:flutter/widgets.dart';
 /// {@endtemplate}
 class InfiniteListLoadingIndicator extends StatefulWidget {
   /// {@macro infinite_list_loading_indicator}
-  const InfiniteListLoadingIndicator({
+  const new({
     super.key,
     this.color = defaultColor,
     this.size = 36,
@@ -66,10 +66,7 @@ class _InfiniteListLoadingIndicatorState
 }
 
 class _LoadingIndicatorPainter extends CustomPainter {
-  const _LoadingIndicatorPainter({
-    required this.color,
-    required this.strokeWidth,
-  });
+  const new({required this.color, required this.strokeWidth});
 
   final Color color;
   final double strokeWidth;

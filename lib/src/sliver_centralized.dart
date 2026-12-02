@@ -8,7 +8,7 @@ import 'package:flutter/widgets.dart';
 class SliverCentralized extends StatefulWidget {
   /// Constructs a [SliverCentralized].
   /// {@macro sliver_centralized}
-  const SliverCentralized({required this.child, super.key});
+  const new({required this.child, super.key});
 
   /// The widget below this widget in the tree.
   final Widget child;

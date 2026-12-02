@@ -12,7 +12,7 @@ import 'package:very_good_infinite_list/src/sliver_centralized.dart';
 /// [ScrollView]. Otherwise, re-fetching data will have an unintuitive behavior.
 class SliverInfiniteList extends StatefulWidget {
   /// Constructs a [SliverInfiniteList].
-  const SliverInfiniteList({
+  const new({
     required this.itemCount,
     required this.onFetchData,
     required this.itemBuilder,
